@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "presentation": {
+      "command": "node",
+      "args": ["C:\\Users\\adminlocal\\Documents\\Plugin Clode Code\\presentation-mcp-server\\dist\\index.js"]
+    }
+  }
+}

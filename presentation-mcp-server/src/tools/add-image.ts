@@ -77,11 +77,11 @@ export class ImageManager {
     try {
       slide.addImage({
         path: imageSource,
-        x: imagePos.x,
-        y: imagePos.y,
-        w: imagePos.w,
-        h: imagePos.h,
-        sizing: { type: 'contain', w: imagePos.w, h: imagePos.h }
+        x: imagePos.x as any,
+        y: imagePos.y as any,
+        w: imagePos.w as any,
+        h: imagePos.h as any,
+        sizing: { type: 'contain', w: imagePos.w as any, h: imagePos.h as any }
       });
 
       return { success: true, message: `Added image to presentation ${presentationId}` };

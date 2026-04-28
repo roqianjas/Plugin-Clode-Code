@@ -4,11 +4,11 @@ import { typography } from '../utils/typography.js';
 export interface SlideLayout {
   name: string;
   background: string;
-  titleY: number;
-  contentY: number;
-  contentX: number;
-  contentW: number;
-  contentH: number;
+  titleY: string | number;
+  contentY: string | number;
+  contentX: string | number;
+  contentW: string | number;
+  contentH: string | number;
 }
 
 export interface PresentationTemplate {

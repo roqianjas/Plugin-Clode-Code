@@ -40,7 +40,7 @@ export class PresentationManager {
 
     titleSlide.addText(title, {
       x: '10%',
-      y: selectedTemplate.layouts.title.titleY,
+      y: selectedTemplate.layouts.title.titleY as any,
       w: '80%',
       h: '15%',
       fontSize: typography.title.fontSize,
@@ -53,7 +53,7 @@ export class PresentationManager {
 
     titleSlide.addText(`Created by ${author}`, {
       x: '10%',
-      y: selectedTemplate.layouts.title.contentY,
+      y: selectedTemplate.layouts.title.contentY as any,
       w: '80%',
       h: '10%',
       fontSize: typography.subtitle.fontSize,
